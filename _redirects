@@ -35,6 +35,14 @@ http://www.draincleaningnaplesflorida.com/* https://draincleaningnaplesflorida.c
 /naples-park.html /naples-park 301
 /east-naples.html /east-naples 301
 /pine-ridge.html /pine-ridge 301
+/emergency-drain-cleaning.html /emergency-drain-cleaning 301
+/commercial-drain-cleaning.html /commercial-drain-cleaning 301
+/sewer-camera-inspection.html /sewer-camera-inspection 301
+/golden-gate.html /golden-gate 301
+/marco-island.html /marco-island 301
+/vineyards.html /vineyards 301
+/drain-maintenance.html /drain-maintenance 301
+/collier-county.html /collier-county 301
 /blog/drain-cleaning-cost-naples.html /blog/drain-cleaning-cost-naples 301
 /blog/sewage-backup-naples.html /blog/sewage-backup-naples 301
 /blog/tree-roots-sewer-line-naples.html /blog/tree-roots-sewer-line-naples 301
@@ -73,6 +81,14 @@ http://www.draincleaningnaplesflorida.com/* https://draincleaningnaplesflorida.c
 /naples-park /naples-park.html 200
 /east-naples /east-naples.html 200
 /pine-ridge /pine-ridge.html 200
+/emergency-drain-cleaning /emergency-drain-cleaning.html 200
+/commercial-drain-cleaning /commercial-drain-cleaning.html 200
+/sewer-camera-inspection /sewer-camera-inspection.html 200
+/golden-gate /golden-gate.html 200
+/marco-island /marco-island.html 200
+/vineyards /vineyards.html 200
+/drain-maintenance /drain-maintenance.html 200
+/collier-county /collier-county.html 200
 
 # Service Area Subfolder 301 Redirects to Canonical Clean URLs
 /service-areas/naples-park /naples-park 301
@@ -89,8 +105,16 @@ http://www.draincleaningnaplesflorida.com/* https://draincleaningnaplesflorida.c
 /drain-cleaning-clogged-ground-drain.html /clogged-drain-unclog 301
 /drain-cleaning-abc /locations 301
 /drain-cleaning-abc.html /locations 301
-/commercial-drain-service /services 301
-/commercial-drain-service.html /services 301
+/commercial-drain-service /commercial-drain-cleaning 301
+/commercial-drain-service.html /commercial-drain-cleaning 301
+/drain-cleaning-cost-naples /blog/drain-cleaning-cost-naples 301
+/drain-cleaning-cost-naples.html /blog/drain-cleaning-cost-naples 301
+/golden-gate-estates /golden-gate 301
+/golden-gate-estates.html /golden-gate 301
+/naples-manor /locations 301
+/naples-manor.html /locations 301
+/coquina-sands /locations 301
+/coquina-sands.html /locations 301
 /slow-drain-clogged-bathroom-sink /clogged-drain-unclog 301
 /slow-drain-clogged-bathroom-sink.html /clogged-drain-unclog 301
 /clogged-main-sewer-line-backing-up-flooding /mainline-drain-cleaning 301
