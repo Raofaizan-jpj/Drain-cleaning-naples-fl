@@ -1,3 +1,9 @@
+Redirect 301 /the-moorings /park-shore-the-moorings
+Redirect 301 /park-shore /park-shore-the-moorings
+Redirect 301 /aqualane-shores /locations
+Redirect 301 /lely-resort /locations
+Redirect 301 /berkshire-lakes /locations
+Redirect 301 /service-areas /locations
 # Clean URLs, Security & Performance for Apache / LiteSpeed hosts
 # (SiteGround, cPanel, Hostinger, GoDaddy, Namecheap...)
 

@@ -1,3 +1,9 @@
+/the-moorings /park-shore-the-moorings 301
+/park-shore /park-shore-the-moorings 301
+/aqualane-shores /locations 301
+/lely-resort /locations 301
+/berkshire-lakes /locations 301
+/service-areas /locations 301
 # Force non-www canonical domain permanent 301 redirect (preserves path and query string)
 https://www.draincleaningnaplesflorida.com/* https://draincleaningnaplesflorida.com/:splat 301!
 http://www.draincleaningnaplesflorida.com/* https://draincleaningnaplesflorida.com/:splat 301!

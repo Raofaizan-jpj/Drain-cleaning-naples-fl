@@ -3,6 +3,36 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/the-moorings",
+      "destination": "/park-shore-the-moorings",
+      "permanent": true
+    },
+    {
+      "source": "/park-shore",
+      "destination": "/park-shore-the-moorings",
+      "permanent": true
+    },
+    {
+      "source": "/aqualane-shores",
+      "destination": "/locations",
+      "permanent": true
+    },
+    {
+      "source": "/lely-resort",
+      "destination": "/locations",
+      "permanent": true
+    },
+    {
+      "source": "/berkshire-lakes",
+      "destination": "/locations",
+      "permanent": true
+    },
+    {
+      "source": "/service-areas",
+      "destination": "/locations",
+      "permanent": true
+    },
+    {
       "source": "/blog.html",
       "destination": "/blog",
       "permanent": true
