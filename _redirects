@@ -53,6 +53,7 @@ http://www.draincleaningnaplesflorida.com/* https://draincleaningnaplesflorida.c
 /blog/drain-cleaning-cost-naples.html /blog/drain-cleaning-cost-naples 301
 /blog/sewage-backup-naples.html /blog/sewage-backup-naples 301
 /blog/tree-roots-sewer-line-naples.html /blog/tree-roots-sewer-line-naples 301
+/blog/home-remedies-unclog-drains.html /blog/home-remedies-unclog-drains 301
 
 # Clean URL Rewrites (Serve static HTML files without 404)
 /blog /blog.html 200
@@ -63,6 +64,10 @@ http://www.draincleaningnaplesflorida.com/* https://draincleaningnaplesflorida.c
 /blog/drain-cleaning-cost-naples/ /blog/drain-cleaning-cost-naples.html 200
 /blog/tree-roots-sewer-line-naples /blog/tree-roots-sewer-line-naples.html 200
 /blog/tree-roots-sewer-line-naples/ /blog/tree-roots-sewer-line-naples.html 200
+/blog/christmas-kitchen-drain-clogs-naples /blog/christmas-kitchen-drain-clogs-naples.html 200
+/blog/christmas-kitchen-drain-clogs-naples/ /blog/christmas-kitchen-drain-clogs-naples.html 200
+/blog/home-remedies-unclog-drains /blog/home-remedies-unclog-drains.html 200
+/blog/home-remedies-unclog-drains/ /blog/home-remedies-unclog-drains.html 200
 /about /about.html 200
 /clogged-drain-unclog /clogged-drain-unclog.html 200
 /contact /contact.html 200
