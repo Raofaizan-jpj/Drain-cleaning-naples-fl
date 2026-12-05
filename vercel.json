@@ -254,6 +254,11 @@
       "permanent": true
     },
     {
+      "source": "/blog/home-remedies-unclog-drains.html",
+      "destination": "/blog/home-remedies-unclog-drains",
+      "permanent": true
+    },
+    {
       "source": "/service-areas/naples-park",
       "destination": "/naples-park",
       "permanent": true
@@ -446,7 +451,7 @@
       ]
     },
     {
-      "source": "/(about|blog|blog/sewage-backup-naples|blog/christmas-kitchen-drain-clogs-naples|contact|locations|privacy-policy|services|sewer-cleaning|clogged-drain-unclog|drain-snaking-cabling|hydro-jetting|kitchen-sink-drain-clog|drain-line-leak|drain-pipe-repair|shower-tub-drain-clog|dishwasher-air-gap-leak|french-drain-services|mainline-drain-cleaning|north-naples|old-naples|pelican-bay|park-shore-the-moorings|port-royal|naples-park|east-naples|pine-ridge|emergency-drain-cleaning|commercial-drain-cleaning|sewer-camera-inspection|golden-gate|marco-island|vineyards|drain-maintenance|collier-county)",
+      "source": "/(about|blog|blog/sewage-backup-naples|blog/christmas-kitchen-drain-clogs-naples|blog/drain-cleaning-cost-naples|blog/tree-roots-sewer-line-naples|blog/home-remedies-unclog-drains|contact|locations|privacy-policy|services|sewer-cleaning|clogged-drain-unclog|drain-snaking-cabling|hydro-jetting|kitchen-sink-drain-clog|drain-line-leak|drain-pipe-repair|shower-tub-drain-clog|dishwasher-air-gap-leak|french-drain-services|mainline-drain-cleaning|north-naples|old-naples|pelican-bay|park-shore-the-moorings|port-royal|naples-park|east-naples|pine-ridge|emergency-drain-cleaning|commercial-drain-cleaning|sewer-camera-inspection|golden-gate|marco-island|vineyards|drain-maintenance|collier-county)",
       "headers": [
         {
           "key": "Cache-Control",
